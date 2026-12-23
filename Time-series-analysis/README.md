@@ -2,9 +2,9 @@
 
 **Project focus:** Time-based data analysis.
 
-**Power BI file:** `Time-series-analysis.pbix` (upload pending)
+**Power BI report:** [Download Time-series-analysis.pbix](Time-series-analysis.pbix)
 
-**Dashboard preview:** Screenshots will be added to `screenshots/` after export from Power BI Desktop.
+**Dashboard preview:** Not uploaded yet. Add a PNG or JPG export to the screenshots folder and embed it here.
 
 **Tools:** Microsoft Power BI Desktop, Power Query, DAX.
 
