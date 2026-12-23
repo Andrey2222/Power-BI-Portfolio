@@ -1,16 +1,33 @@
 # Power BI Portfolio
 
-A portfolio of Microsoft Power BI projects developed during data analytics training and independent practice.
+A portfolio of Microsoft Power BI reports developed during data analytics training and independent practice. Each project folder includes the downloadable Power BI report and dashboard preview images where available.
 
 ## Projects
 
-| Project | Area | Report file |
+| Project | Download report | Preview |
 |---|---|---|
-| [Adventure Works Quarterly Report](Adventure-Works-Quarterly-Report/README.md) | Quarterly reporting | PBIX upload pending |
-| [Adventure Works Revenue Report](Adventure-Works-Revenue-Report/README.md) | Revenue reporting | PBIX upload pending |
-| [Performing an Analysis](Performing-an-analysis/README.md) | Data analysis | PBIX upload pending |
-| [Tailwind Traders Report](Tailwind-Traders-Report/README.md) | Business reporting | PBIX upload pending |
-| [Time Series Analysis](Time-series-analysis/README.md) | Time-based analysis | PBIX upload pending |
+| Adventure Works Quarterly Report | [Download PBIX](Adventure-Works-Quarterly-Report/Adventure-Works-Quarterly-Report.pbix) | [View screenshot](Adventure-Works-Quarterly-Report/screenshots/Adventure-Works-Quarterly-Report.png) |
+| Adventure Works Revenue Report | [Download PBIX](Adventure-Works-Revenue-Report/Adventure-Works-Revenue-Report.pbix) | [View screenshot](Adventure-Works-Revenue-Report/screenshots/Adventure-Works-Revenue-Report.png) |
+| Performing an Analysis | [Download PBIX](Performing-an-analysis/Performing-an-analysis.pbix) | [View screenshot](Performing-an-analysis/screenshots/Performing-an-analysis.png) |
+| Tailwind Traders Report | [Download PBIX](Tailwind-Traders-Report/Tailwind%20Traders%20Report.pbix.pbix) | [Sales Overview](Tailwind-Traders-Report/screenshots/Tailwind%20Traders%20Report_Sales%20Overview.png) · [Profit Overview](Tailwind-Traders-Report/screenshots/Tailwind%20Traders%20Report_Profit%20Overview.png) |
+| Time Series Analysis | [Download PBIX](Time-series-analysis/Time-series-analysis.pbix) | Screenshot not uploaded yet |
+
+## Dashboard previews
+
+### Adventure Works Quarterly Report
+![Adventure Works Quarterly Report](Adventure-Works-Quarterly-Report/screenshots/Adventure-Works-Quarterly-Report.png)
+
+### Adventure Works Revenue Report
+![Adventure Works Revenue Report](Adventure-Works-Revenue-Report/screenshots/Adventure-Works-Revenue-Report.png)
+
+### Performing an Analysis
+![Performing an Analysis](Performing-an-analysis/screenshots/Performing-an-analysis.png)
+
+### Tailwind Traders — Sales Overview
+![Tailwind Traders Sales Overview](Tailwind-Traders-Report/screenshots/Tailwind%20Traders%20Report_Sales%20Overview.png)
+
+### Tailwind Traders — Profit Overview
+![Tailwind Traders Profit Overview](Tailwind-Traders-Report/screenshots/Tailwind%20Traders%20Report_Profit%20Overview.png)
 
 ## Tools and skills
 
@@ -19,8 +36,6 @@ A portfolio of Microsoft Power BI projects developed during data analytics train
 - DAX
 - Data modelling and report design
 
-Each project folder is intended to contain its Power BI `.pbix` file, dashboard screenshots, and a short project description. The `.pbix` files have not yet been added to this repository.
+## How to view
 
-## Viewing the projects
-
-Download a `.pbix` report from its project folder once uploaded, then open it with Microsoft Power BI Desktop.
+Download any PBIX file and open it with Microsoft Power BI Desktop. Screenshots provide a quick preview without requiring Power BI.
