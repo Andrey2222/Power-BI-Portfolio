@@ -9,7 +9,7 @@ A portfolio of Microsoft Power BI reports developed during data analytics traini
 | Adventure Works Quarterly Report | [Download PBIX](Adventure-Works-Quarterly-Report/Adventure-Works-Quarterly-Report.pbix) | [View screenshot](Adventure-Works-Quarterly-Report/screenshots/Adventure-Works-Quarterly-Report.png) |
 | Adventure Works Revenue Report | [Download PBIX](Adventure-Works-Revenue-Report/Adventure-Works-Revenue-Report.pbix) | [View screenshot](Adventure-Works-Revenue-Report/screenshots/Adventure-Works-Revenue-Report.png) |
 | Performing an Analysis | [Download PBIX](Performing-an-analysis/Performing-an-analysis.pbix) | [View screenshot](Performing-an-analysis/screenshots/Performing-an-analysis.png) |
-| Tailwind Traders Report | [Download PBIX](Tailwind-Traders-Report/Tailwind%20Traders%20Report.pbix.pbix) | [Sales Overview](Tailwind-Traders-Report/screenshots/Tailwind%20Traders%20Report_Sales%20Overview.png) · [Profit Overview](Tailwind-Traders-Report/screenshots/Tailwind%20Traders%20Report_Profit%20Overview.png) |
+| Tailwind Traders Report | [Download PBIX](Tailwind-Traders-Report/Tailwind-Traders-Report.pbix) | [Sales Overview](Tailwind-Traders-Report/screenshots/Tailwind%20Traders%20Report_Sales%20Overview.png) · [Profit Overview](Tailwind-Traders-Report/screenshots/Tailwind%20Traders%20Report_Profit%20Overview.png) |
 | Time Series Analysis | [Download PBIX](Time-series-analysis/Time-series-analysis.pbix) | Screenshot not uploaded yet |
 
 ## Dashboard previews
