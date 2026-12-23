@@ -2,10 +2,12 @@
 
 **Project focus:** Revenue reporting using the Adventure Works sample project.
 
-**Power BI file:** `Adventure-Works-Revenue-Report.pbix` (upload pending)
+**Power BI report:** [Download Adventure-Works-Revenue-Report.pbix](Adventure-Works-Revenue-Report.pbix)
 
-**Dashboard preview:** Screenshots will be added to `screenshots/` after export from Power BI Desktop.
+## Dashboard preview
+
+![Adventure Works Revenue Report](screenshots/Adventure-Works-Revenue-Report.png)
 
 **Tools:** Microsoft Power BI Desktop, Power Query, DAX.
 
-This entry currently describes the project at a high level based on the supplied file name. Specific revenue measures, transformations, and findings should be documented after reviewing the report itself.
+This project is documented at a high level based on its supplied name. Specific revenue measures, transformations, and findings can be added after reviewing the report pages and model.
