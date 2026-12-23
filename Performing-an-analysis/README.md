@@ -2,9 +2,11 @@
 
 **Project focus:** Data analysis and report development.
 
-**Power BI file:** `Performing-an-analysis.pbix` (upload pending)
+**Power BI report:** [Download Performing-an-analysis.pbix](Performing-an-analysis.pbix)
 
-**Dashboard preview:** Screenshots will be added to `screenshots/` after export from Power BI Desktop.
+## Dashboard preview
+
+![Performing an Analysis](screenshots/Performing-an-analysis.png)
 
 **Tools:** Microsoft Power BI Desktop, Power Query, DAX.
 
